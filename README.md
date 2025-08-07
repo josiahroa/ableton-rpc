@@ -1,0 +1,38 @@
+# ableton-rpc
+
+A lightweight Windows application written in Go that automatically updates your Discord Rich Presence when Ableton Live 
+12 is running. It detects whether `Ableton Live 12 Standard` or `Ableton Live 12 Suite` editions are active and sets a 
+custom presence using the Discord RPC API.
+
+![my_img](./assets/example.png)
+
+## Installation
+
+### Custom
+
+#### Prerequisites
+1. Go 1.24
+2. Windows
+
+#### Steps
+
+1. Pull the repository and navigate to it on your system
+
+2. Run the command in the root of the project folder
+    ```
+    go build -ldflags="-H windowsgui" -o AbletonPresence.exe
+    ```
+
+3. Run the executable. The app will now be running in the background
+
+4. To stop the app, access task manager with `Ctrl + Alt + Del`. Search for AbletonPresence.exe and stop the process.
+
+### Download
+
+Requires Windows
+
+1. Download the [latest release](https://github.com/josiahroa/ableton-rpc/releases)
+
+2. Run the .exe
+
+3. To stop the app, access task manager with `Ctrl + Alt + Del`. Search for AbletonPresence.exe and stop the process.

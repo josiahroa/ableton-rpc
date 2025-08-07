@@ -17,7 +17,7 @@ and searches for a matching app name.
 
 names: a slice of executable names, e.g. ["Ableton Live 12 Standard.exe", "Ableton Live 12 Suite.exe"]
 
-Returns the name of the discovered process, or false otherwise.
+Returns the name of the discovered process or an empty string if otherwise
 Returns an error if there was an issue accessing the process list
 */
 func getProcessRunStatus(names []string) (string, error) {
